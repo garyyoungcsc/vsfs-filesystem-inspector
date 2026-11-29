@@ -1,0 +1,15 @@
+
+# Compiled C programs and object files
+statimg
+a.out
+*.o
+
+# Editor and temporary files
+*.swp
+*~
+.DS_Store
+.vscode/
+
+# Compressed build archives
+*.tar
+*.tar.gz
